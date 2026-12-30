@@ -1,0 +1,14 @@
+{
+  "name": "跨境智造 ERP",
+  "short_name": "跨境ERP",
+  "description": "跨境电商订单、库存、采购、物流与利润一体化管理系统",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f7fb",
+  "theme_color": "#4f46e5",
+  "orientation": "portrait-primary",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

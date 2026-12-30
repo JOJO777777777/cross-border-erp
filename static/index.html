@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#4f46e5">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="跨境ERP">
+  <title>跨境智造 ERP · 跨境电商一体化管理系统</title>
+  <link rel="manifest" href="/manifest.json">
+  <link rel="icon" href="/icon-192.png">
+  <link rel="stylesheet" href="/app.css">
+</head>
+<body>
+  <div class="app-shell">
+    <!-- 桌面侧边栏 -->
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-mark">跨</div>
+        <div class="brand-text">
+          <strong>跨境智造 ERP</strong>
+          <span>Cross-border Commerce</span>
+        </div>
+      </div>
+      <nav class="side-nav" id="sideNav"></nav>
+      <div class="sidebar-foot">
+        <div class="sync-badge"><i class="dot"></i> 数据已同步 · SQLite</div>
+        <div class="side-sub">多平台 · 多币种 · 多仓库</div>
+      </div>
+    </aside>
+
+    <!-- 主区域 -->
+    <div class="main-wrap">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="icon-btn menu-btn" id="menuBtn" aria-label="打开菜单">
+            <svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+          </button>
+          <div class="page-title-wrap">
+            <h1 id="pageTitle">工作台</h1>
+            <span id="pageSubtitle">经营总览与实时数据</span>
+          </div>
+        </div>
+        <div class="topbar-right">
+          <div class="global-search">
+            <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+            <input id="globalSearch" type="search" placeholder="搜索订单号 / SKU / 买家..." autocomplete="off">
+          </div>
+          <button class="icon-btn" id="themeBtn" title="切换深色模式" aria-label="切换深色模式">
+            <svg viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+          </button>
+          <button class="btn btn-primary btn-sm" id="quickAddBtn">
+            <svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>
+            <span>新增</span>
+          </button>
+        </div>
+      </header>
+
+      <main class="content" id="view">
+        <div class="loading-screen">正在加载数据...</div>
+      </main>
+    </div>
+
+    <!-- 手机底部导航 -->
+    <nav class="tabbar" id="tabbar"></nav>
+    <!-- 更多功能抽屉 -->
+    <div class="drawer-mask" id="drawerMask"></div>
+    <div class="drawer" id="drawer">
+      <div class="drawer-head"><strong>更多功能</strong><button class="icon-btn" id="drawerClose">✕</button></div>
+      <div class="drawer-grid" id="drawerGrid"></div>
+    </div>
+  </div>
+
+  <!-- 通用弹窗 -->
+  <div class="modal-mask" id="modalMask">
+    <div class="modal" id="modal" role="dialog" aria-modal="true">
+      <div class="modal-head">
+        <h3 id="modalTitle">标题</h3>
+        <button class="icon-btn" id="modalClose" aria-label="关闭">✕</button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+      <div class="modal-foot" id="modalFoot"></div>
+    </div>
+  </div>
+
+  <div class="toast-wrap" id="toastWrap"></div>
+  <script src="/app.js"></script>
+</body>
+</html>
